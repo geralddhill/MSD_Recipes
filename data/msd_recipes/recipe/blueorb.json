@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "pdp",
+    "dgd",
+    "pdp"
+  ],
+  "key": {
+    "p": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "d": {
+      "item": "minecraft:diamond"
+    },
+    "g": {
+      "item": "cobblemon:water_gem"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:blueorb",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "cobblemon:rock_gem"
+    }
+  ],
+  "result": {
+    "id": "mega_showdown:stoneplate",
+    "count": 1
+  }
+}

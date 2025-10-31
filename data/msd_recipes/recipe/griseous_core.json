@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " d ",
+    "dcd",
+    " d "
+  ],
+  "key": {
+    "d": {
+      "item": "minecraft:diamond"
+    },
+    "c": {
+      "item": "mega_showdown:griseous_orb"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:griseous_core",
+    "count": 1
+  }
+}

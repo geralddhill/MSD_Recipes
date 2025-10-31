@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " g ",
+    "pbd",
+    " n "
+  ],
+  "key": {
+    "g": {
+      "item": "minecraft:gold_ingot"
+    },
+    "n": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "p": {
+      "item": "cobblemon:psychic_gem"
+    },
+    "d": {
+      "item": "cobblemon:dark_gem"
+    },
+    "b": {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:prison_bottle",
+    "count": 1
+  }
+}

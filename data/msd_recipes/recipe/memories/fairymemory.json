@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "simpletms:tr_blank"
+    },
+    {
+      "item": "cobblemon:fairy_gem"
+    }
+  ],
+  "result": {
+    "id": "mega_showdown:fairymemory",
+    "count": 1
+  }
+}

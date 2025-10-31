@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " d ",
+    "dcd",
+    " d "
+  ],
+  "key": {
+    "d": {
+      "item": "minecraft:diamond"
+    },
+    "c": {
+      "item": "mega_showdown:lustrous_orb"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:lustrous_globe",
+    "count": 1
+  }
+}

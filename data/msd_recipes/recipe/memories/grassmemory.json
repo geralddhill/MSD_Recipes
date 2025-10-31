@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "simpletms:tr_blank"
+    },
+    {
+      "item": "cobblemon:grass_gem"
+    }
+  ],
+  "result": {
+    "id": "mega_showdown:grassmemory",
+    "count": 1
+  }
+}

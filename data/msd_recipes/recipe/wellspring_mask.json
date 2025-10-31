@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ghg"
+  ],
+  "key": {
+    "g": {
+      "item": "cobblemon:water_gem"
+    },
+    "h": {
+      "item": "diamond_helmet"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:wellspring_mask",
+    "count": 1
+  }
+}

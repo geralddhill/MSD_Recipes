@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " l ",
+    "tgf",
+    " e "
+  ],
+  "key": {
+    "g": {
+      "item": "minecraft:glass"
+    },
+    "l": {
+      "item": "cobblemon:ground_gem"
+    },
+    "t": {
+      "item": "cobblemon:electric_gem"
+    },
+    "f": {
+      "item": "cobblemon:flying_gem"
+    },
+    "e": {
+      "item": "cobblemon:fairy_gem"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:reveal_glass",
+    "count": 1
+  }
+}

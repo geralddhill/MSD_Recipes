@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": {
+    "item": "minecraft:book"
+  },
+  "addition": {
+    "item": "cobblemon:dark_gem"
+  },
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "result": {
+    "id": "mega_showdown:scroll_of_darkness",
+    "count": 1
+  }
+}

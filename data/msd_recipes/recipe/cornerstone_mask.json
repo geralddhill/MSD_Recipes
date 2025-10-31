@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ghg"
+  ],
+  "key": {
+    "g": {
+      "item": "cobblemon:rock_gem"
+    },
+    "h": {
+      "item": "diamond_helmet"
+    }
+  },
+  "result": {
+    "id": "mega_showdown:cornerstone_mask",
+    "count": 1
+  }
+}
